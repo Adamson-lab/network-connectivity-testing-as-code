@@ -1,0 +1,16 @@
+test_id: net-gcp-bastion-icmp-009
+provider: gcp-network-intelligence
+environment: staging
+source_endpoint: 10.31.1.7:1
+target_endpoint: 10.31.4.25:1
+protocol: ICMP
+target_port: 1
+expected_reachable: true
+max_rtt_ms: 10.0
+max_loss_pct: 0.1
+mtu_bytes: 1460
+tls_required: false
+simulated_rtt_ms: 1.9
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: sre-ops

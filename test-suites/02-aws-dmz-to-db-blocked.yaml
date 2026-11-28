@@ -1,0 +1,16 @@
+test_id: net-aws-dmz-db-002
+provider: aws-reachability
+environment: prod
+source_endpoint: 10.10.9.50:443
+target_endpoint: 10.10.4.12:5432
+protocol: TCP
+target_port: 5432
+expected_reachable: false
+max_rtt_ms: 20.0
+max_loss_pct: 100.0
+mtu_bytes: 9001
+tls_required: false
+simulated_rtt_ms: 0.0
+simulated_loss_pct: 100.0
+simulated_reachable: false
+owner_team: edge-security

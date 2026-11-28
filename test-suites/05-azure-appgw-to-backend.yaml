@@ -1,0 +1,16 @@
+test_id: net-az-appgw-be-005
+provider: azure-connectivity
+environment: prod
+source_endpoint: 10.20.4.10:443
+target_endpoint: 10.20.2.88:8443
+protocol: HTTPS
+target_port: 8443
+expected_reachable: true
+max_rtt_ms: 20.0
+max_loss_pct: 0.1
+mtu_bytes: 1500
+tls_required: true
+simulated_rtt_ms: 4.8
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: app-mesh

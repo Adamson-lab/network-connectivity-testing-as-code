@@ -1,0 +1,3 @@
+flowchart LR
+    Mod["connectivity-evidence-sink"] --> Ret["retention_days >= 90 (365)"]
+    Ret --> Worm["worm_locked = true"]

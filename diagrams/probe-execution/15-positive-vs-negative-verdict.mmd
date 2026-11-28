@@ -1,0 +1,3 @@
+flowchart TB
+    Exp["expected_reachable"] --> T{"true?"} --> Pos["Require simulated_reachable=true + RTT/Loss SLA"]
+    Exp --> F{"false?"} --> Neg["Require simulated_reachable=false"]

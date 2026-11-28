@@ -1,0 +1,17 @@
+{
+  "allowed_providers": [
+    "aws-reachability",
+    "azure-connectivity",
+    "gcp-network-intelligence",
+    "hybrid-vpn-bgp"
+  ],
+  "allowed_protocols": ["TCP", "UDP", "HTTPS", "DNS", "BGP", "ICMP"],
+  "allowed_environments": ["prod", "staging", "dev", "shared-services", "dmz"],
+  "min_port": 1,
+  "max_port": 65535,
+  "min_mtu_bytes": 1280,
+  "max_mtu_bytes": 9001,
+  "default_max_rtt_ms": 50.0,
+  "min_packet_loss_pct": 0.0,
+  "max_packet_loss_pct": 100.0
+}

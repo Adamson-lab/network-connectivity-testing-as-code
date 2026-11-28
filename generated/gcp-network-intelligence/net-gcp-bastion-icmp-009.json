@@ -1,0 +1,28 @@
+{
+  "environment": "staging",
+  "expected_reachable": true,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.1,
+  "max_rtt_ms": 10.0,
+  "mtu_bytes": 1460,
+  "owner_team": "sre-ops",
+  "posture_tags": [
+    "nonprod_path",
+    "positive_allow_assertion",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "ICMP",
+  "provider": "gcp-network-intelligence",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.0,
+  "simulated_reachable": true,
+  "simulated_rtt_ms": 1.9,
+  "source_endpoint": "10.31.1.7:1",
+  "status": "PASS",
+  "target_endpoint": "10.31.4.25:1",
+  "target_port": 1,
+  "test_id": "net-gcp-bastion-icmp-009",
+  "tls_required": false
+}

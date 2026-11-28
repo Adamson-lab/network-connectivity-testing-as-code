@@ -1,0 +1,3 @@
+flowchart LR
+    EKS["10.10.1.24"] --> TGW["AWS VPC / SG"]
+    TGW --> RDS["10.10.4.12:5432 (RTT 3.4ms <= 15ms)"]

@@ -1,0 +1,4 @@
+flowchart LR
+    Port["target_port"] --> Check{"1 <= port <= 65535?"}
+    Check -->|Yes| Valid["Valid L4 Port"]
+    Check -->|No| Err["Reject Invalid Port"]

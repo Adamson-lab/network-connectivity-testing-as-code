@@ -1,0 +1,4 @@
+provider_id: aws-reachability
+probe_engine: AWS_VPC_REACHABILITY_ANALYZER_AND_SYNTHETIC_PING
+default_mtu_bytes: 9001
+supports_transit_gateway_trace: true

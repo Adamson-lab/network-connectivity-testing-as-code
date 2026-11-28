@@ -1,0 +1,10 @@
+stateDiagram-v2
+    [*] --> DeclarativeSpecs: Author 12 test-suites/*.yaml
+    DeclarativeSpecs --> SchemaAndProtocolGate: Validate Port (1..65535), MTU (1280..9001), RTT & Loss
+    SchemaAndProtocolGate --> InvalidSpecError: Schema / Range Violation
+    SchemaAndProtocolGate --> AssertionEvaluator: All 12 Suites Valid
+    AssertionEvaluator --> PositivePathCheck: expected_reachable=true (RTT & Loss SLA)
+    AssertionEvaluator --> NegativePathCheck: expected_reachable=false (Deny / Unreachable SLA)
+    PositivePathCheck --> ArtifactCompiler: Emit JSON, CSV, JUnit XML, TXT & SHA-256 Ledger
+    NegativePathCheck --> ArtifactCompiler: Emit JSON, CSV, JUnit XML, TXT & SHA-256 Ledger
+    ArtifactCompiler --> [*]

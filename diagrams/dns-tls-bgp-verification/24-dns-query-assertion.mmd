@@ -1,0 +1,3 @@
+flowchart LR
+    DNS["DNS:53"] --> Probe["net-gcp-gke-dns-007"]
+    Probe --> SLA["RTT 2.2ms <= 12.0ms"]

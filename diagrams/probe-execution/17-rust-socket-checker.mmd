@@ -1,0 +1,3 @@
+flowchart LR
+    Target["addr:port"] --> Rs["src/rust_socket_checker/socket_check.rs"]
+    Rs --> Conn["TcpStream::connect_timeout"]

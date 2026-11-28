@@ -1,0 +1,5 @@
+flowchart LR
+    Push["Push / PR"] --> Doc["doctor.py"]
+    Doc --> Val["nettestctl validate"]
+    Val --> Comp["nettestctl compile"]
+    Comp --> Test["unittest discover"]

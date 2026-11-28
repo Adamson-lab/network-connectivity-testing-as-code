@@ -1,0 +1,4 @@
+provider_id: azure-connectivity
+probe_engine: AZURE_CONNECTION_MONITOR_AND_NSG_DIAGNOSTICS
+default_mtu_bytes: 1500
+supports_transit_gateway_trace: true

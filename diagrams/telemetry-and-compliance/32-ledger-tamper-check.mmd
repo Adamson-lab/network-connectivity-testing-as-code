@@ -1,0 +1,3 @@
+flowchart LR
+    Mutate["Tamper payload_json or entry_hash"] --> Verify["ConnectivityAuditLedger.verify()"]
+    Verify --> Fail["Returns (False, mismatch)"]

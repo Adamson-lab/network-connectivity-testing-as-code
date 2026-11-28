@@ -1,0 +1,16 @@
+test_id: net-aws-eks-rds-001
+provider: aws-reachability
+environment: prod
+source_endpoint: 10.10.1.24:443
+target_endpoint: 10.10.4.12:5432
+protocol: TCP
+target_port: 5432
+expected_reachable: true
+max_rtt_ms: 15.0
+max_loss_pct: 0.1
+mtu_bytes: 9001
+tls_required: true
+simulated_rtt_ms: 3.4
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: data-platform

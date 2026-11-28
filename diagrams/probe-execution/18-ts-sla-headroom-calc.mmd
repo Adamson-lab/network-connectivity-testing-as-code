@@ -1,0 +1,4 @@
+flowchart LR
+    Max["maxRttMs"] --> Sub["maxRttMs - simulatedRttMs"]
+    Sim["simulatedRttMs"] --> Sub
+    Sub --> Out["slaHeadroomMs"]

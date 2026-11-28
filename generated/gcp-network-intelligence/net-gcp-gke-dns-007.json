@@ -1,0 +1,28 @@
+{
+  "environment": "shared-services",
+  "expected_reachable": true,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.05,
+  "max_rtt_ms": 12.0,
+  "mtu_bytes": 1460,
+  "owner_team": "core-net",
+  "posture_tags": [
+    "nonprod_path",
+    "positive_allow_assertion",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "DNS",
+  "provider": "gcp-network-intelligence",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.0,
+  "simulated_reachable": true,
+  "simulated_rtt_ms": 2.2,
+  "source_endpoint": "10.30.2.19:53",
+  "status": "PASS",
+  "target_endpoint": "10.30.0.53:53",
+  "target_port": 53,
+  "test_id": "net-gcp-gke-dns-007",
+  "tls_required": false
+}

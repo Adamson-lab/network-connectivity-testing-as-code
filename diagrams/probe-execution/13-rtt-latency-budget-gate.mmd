@@ -1,0 +1,4 @@
+flowchart LR
+    RTT["simulated_rtt_ms"] --> Le{"<= max_rtt_ms?"}
+    Le -->|Yes| Pass["RTT SLA Met"]
+    Le -->|No| Fail["RTT SLA Violated"]

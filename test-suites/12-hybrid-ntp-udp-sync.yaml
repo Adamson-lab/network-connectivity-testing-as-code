@@ -1,0 +1,16 @@
+test_id: net-hyb-ntp-udp-012
+provider: hybrid-vpn-bgp
+environment: shared-services
+source_endpoint: 172.24.10.9:123
+target_endpoint: 10.40.0.123:123
+protocol: UDP
+target_port: 123
+expected_reachable: true
+max_rtt_ms: 60.0
+max_loss_pct: 0.5
+mtu_bytes: 1400
+tls_required: false
+simulated_rtt_ms: 28.4
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: core-timing

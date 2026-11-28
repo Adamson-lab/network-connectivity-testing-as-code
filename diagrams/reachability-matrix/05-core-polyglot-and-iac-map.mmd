@@ -1,0 +1,21 @@
+flowchart TD
+    subgraph Core["Python nettestctl Engine"]
+        CLI["cli.py (validate / run / compile)"]
+        Eval["evaluator.py (SLA & Deny Logic)"]
+        Ledger["ledger/connectivity_chain.py (SHA-256)"]
+        CLI --> Eval --> Ledger
+    end
+
+    subgraph Polyglot["Go / Rust / TypeScript Probes"]
+        GoP["src/go_prober/prober.go"]
+        RsP["src/rust_socket_checker/socket_check.rs"]
+        TsR["src/ts_assertion_runner/runner.ts"]
+    end
+
+    subgraph IaC["Terraform & Rego Guardrails"]
+        TF["infra/stacks/enterprise-connectivity-suite"]
+        Rego["policies/connectivity_assertions.rego"]
+    end
+
+    CLI -.-> GoP & RsP & TsR
+    CLI -.-> TF & Rego

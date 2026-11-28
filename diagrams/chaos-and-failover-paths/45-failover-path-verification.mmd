@@ -1,0 +1,4 @@
+flowchart TB
+    Primary["Primary Tunnel (RTT 42.5ms)"] --> Gate{"SLA Pass?"}
+    Gate -->|Yes| Pass["PASS"]
+    Gate -->|No| Alert["Trigger WAN Failover Alert"]

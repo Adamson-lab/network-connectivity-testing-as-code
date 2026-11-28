@@ -1,0 +1,4 @@
+flowchart LR
+    MTU["mtu_bytes"] --> Range{"1280 <= mtu <= 9001?"}
+    Range -->|Yes| Ok["Valid Path MTU"]
+    Range -->|No| Err["Reject Out-of-Range MTU"]

@@ -1,0 +1,16 @@
+NETWORK CONNECTIVITY TESTING AS CODE — EXECUTION SUMMARY
+==========================================================
+[PASS] net-aws-dmz-db-002 (aws-reachability/TCP:5432) 10.10.9.50:443 -> 10.10.4.12:5432 rtt=0.0ms/20.0ms
+[PASS] net-aws-eks-rds-001 (aws-reachability/TCP:5432) 10.10.1.24:443 -> 10.10.4.12:5432 rtt=3.4ms/15.0ms
+[PASS] net-aws-tgw-s3-003 (aws-reachability/HTTPS:443) 10.10.2.33:443 -> 10.10.250.10:443 rtt=2.1ms/12.0ms
+[PASS] net-az-aks-kv-004 (azure-connectivity/HTTPS:443) 10.20.1.15:443 -> 10.20.8.9:443 rtt=6.1ms/25.0ms
+[PASS] net-az-appgw-be-005 (azure-connectivity/HTTPS:8443) 10.20.4.10:443 -> 10.20.2.88:8443 rtt=4.8ms/20.0ms
+[PASS] net-az-dev-prod-006 (azure-connectivity/HTTPS:443) 10.22.5.14:443 -> 10.20.8.9:443 rtt=0.0ms/30.0ms
+[PASS] net-gcp-app-spanner-008 (gcp-network-intelligence/TCP:443) 10.30.3.41:443 -> 10.30.6.20:443 rtt=5.0ms/18.0ms
+[PASS] net-gcp-bastion-icmp-009 (gcp-network-intelligence/ICMP:1) 10.31.1.7:1 -> 10.31.4.25:1 rtt=1.9ms/10.0ms
+[PASS] net-gcp-gke-dns-007 (gcp-network-intelligence/DNS:53) 10.30.2.19:53 -> 10.30.0.53:53 rtt=2.2ms/12.0ms
+[PASS] net-hyb-dc1-aws-010 (hybrid-vpn-bgp/BGP:179) 172.24.10.2:179 -> 169.254.21.1:179 rtt=42.5ms/85.0ms
+[PASS] net-hyb-ntp-udp-012 (hybrid-vpn-bgp/UDP:123) 172.24.10.9:123 -> 10.40.0.123:123 rtt=28.4ms/60.0ms
+[PASS] net-hyb-stg-er-011 (hybrid-vpn-bgp/TCP:443) 172.24.20.8:443 -> 10.40.1.10:443 rtt=46.0ms/95.0ms
+----------------------------------------------------------
+TOTAL=12 PASS=12 FAIL=0

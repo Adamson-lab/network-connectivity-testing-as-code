@@ -1,0 +1,3 @@
+flowchart LR
+    Args["host port"] --> Go["src/go_prober/prober.go"]
+    Go --> Dial["net.DialTimeout(tcp, 150ms)"]

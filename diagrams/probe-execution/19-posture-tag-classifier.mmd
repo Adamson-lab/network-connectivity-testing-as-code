@@ -1,0 +1,4 @@
+flowchart TB
+    Res["ConnectivityAssertionResult"] --> T1["prod_path / nonprod_path"]
+    Res --> T2["negative_deny_assertion / positive_allow_assertion"]
+    Res --> T3["tls_enforced / jumbo_mtu_9000"]

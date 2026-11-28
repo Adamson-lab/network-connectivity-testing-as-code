@@ -1,0 +1,16 @@
+test_id: net-aws-tgw-s3-003
+provider: aws-reachability
+environment: shared-services
+source_endpoint: 10.10.2.33:443
+target_endpoint: 10.10.250.10:443
+protocol: HTTPS
+target_port: 443
+expected_reachable: true
+max_rtt_ms: 12.0
+max_loss_pct: 0.05
+mtu_bytes: 9001
+tls_required: true
+simulated_rtt_ms: 2.1
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: storage-infra

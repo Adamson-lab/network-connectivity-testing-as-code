@@ -1,0 +1,4 @@
+provider_id: gcp-network-intelligence
+probe_engine: GCP_CONNECTIVITY_TESTS_AND_FIREWALL_INSIGHTS
+default_mtu_bytes: 1460
+supports_transit_gateway_trace: true

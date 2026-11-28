@@ -1,0 +1,29 @@
+{
+  "environment": "prod",
+  "expected_reachable": false,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 100.0,
+  "max_rtt_ms": 20.0,
+  "mtu_bytes": 9001,
+  "owner_team": "edge-security",
+  "posture_tags": [
+    "prod_path",
+    "negative_deny_assertion",
+    "jumbo_mtu_9000",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "TCP",
+  "provider": "aws-reachability",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 100.0,
+  "simulated_reachable": false,
+  "simulated_rtt_ms": 0.0,
+  "source_endpoint": "10.10.9.50:443",
+  "status": "PASS",
+  "target_endpoint": "10.10.4.12:5432",
+  "target_port": 5432,
+  "test_id": "net-aws-dmz-db-002",
+  "tls_required": false
+}

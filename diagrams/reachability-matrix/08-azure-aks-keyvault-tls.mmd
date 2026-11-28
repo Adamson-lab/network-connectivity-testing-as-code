@@ -1,0 +1,3 @@
+flowchart LR
+    AKS["10.20.1.15"] --> PE["Azure Private Link / HTTPS:443"]
+    PE --> KV["10.20.8.9:443 (TLS=true)"]

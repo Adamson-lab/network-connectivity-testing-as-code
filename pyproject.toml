@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nettestctl"
+version = "2.0.0"
+description = "Enterprise Network Connectivity Testing as Code: declarative reachability assertions, MTU/latency/jitter/packet-loss SLA evaluation, JUnit/CSV/JSON/TXT reports, and SHA-256 audit ledger"
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+dependencies = []
+
+[project.scripts]
+nettestctl = "nettestctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

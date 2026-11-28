@@ -1,0 +1,16 @@
+test_id: net-hyb-stg-er-011
+provider: hybrid-vpn-bgp
+environment: staging
+source_endpoint: 172.24.20.8:443
+target_endpoint: 10.40.1.10:443
+protocol: TCP
+target_port: 443
+expected_reachable: true
+max_rtt_ms: 95.0
+max_loss_pct: 1.0
+mtu_bytes: 1400
+tls_required: true
+simulated_rtt_ms: 46.0
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: app-platform

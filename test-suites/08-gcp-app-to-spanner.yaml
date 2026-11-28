@@ -1,0 +1,16 @@
+test_id: net-gcp-app-spanner-008
+provider: gcp-network-intelligence
+environment: prod
+source_endpoint: 10.30.3.41:443
+target_endpoint: 10.30.6.20:443
+protocol: TCP
+target_port: 443
+expected_reachable: true
+max_rtt_ms: 18.0
+max_loss_pct: 0.1
+mtu_bytes: 1460
+tls_required: true
+simulated_rtt_ms: 5.0
+simulated_loss_pct: 0.0
+simulated_reachable: true
+owner_team: data-infra

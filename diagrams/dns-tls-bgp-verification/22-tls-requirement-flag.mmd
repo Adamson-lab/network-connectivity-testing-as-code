@@ -1,0 +1,4 @@
+flowchart LR
+    TLS["tls_required"] --> Bool{"Strict bool?"}
+    Bool -->|Yes| Tag["tls_enforced tag"]
+    Bool -->|No| Err["Reject Non-Boolean"]

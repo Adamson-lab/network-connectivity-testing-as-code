@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="network-connectivity-testing-as-code" tests="12" failures="0" errors="0">
+  <testcase classname="aws-reachability" name="net-aws-dmz-db-002" time="0.0000"/>
+  <testcase classname="aws-reachability" name="net-aws-eks-rds-001" time="0.0034"/>
+  <testcase classname="aws-reachability" name="net-aws-tgw-s3-003" time="0.0021"/>
+  <testcase classname="azure-connectivity" name="net-az-aks-kv-004" time="0.0061"/>
+  <testcase classname="azure-connectivity" name="net-az-appgw-be-005" time="0.0048"/>
+  <testcase classname="azure-connectivity" name="net-az-dev-prod-006" time="0.0000"/>
+  <testcase classname="gcp-network-intelligence" name="net-gcp-app-spanner-008" time="0.0050"/>
+  <testcase classname="gcp-network-intelligence" name="net-gcp-bastion-icmp-009" time="0.0019"/>
+  <testcase classname="gcp-network-intelligence" name="net-gcp-gke-dns-007" time="0.0022"/>
+  <testcase classname="hybrid-vpn-bgp" name="net-hyb-dc1-aws-010" time="0.0425"/>
+  <testcase classname="hybrid-vpn-bgp" name="net-hyb-ntp-udp-012" time="0.0284"/>
+  <testcase classname="hybrid-vpn-bgp" name="net-hyb-stg-er-011" time="0.0460"/>
+</testsuite>

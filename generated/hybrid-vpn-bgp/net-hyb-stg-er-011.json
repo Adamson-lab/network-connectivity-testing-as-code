@@ -1,0 +1,29 @@
+{
+  "environment": "staging",
+  "expected_reachable": true,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 1.0,
+  "max_rtt_ms": 95.0,
+  "mtu_bytes": 1400,
+  "owner_team": "app-platform",
+  "posture_tags": [
+    "nonprod_path",
+    "positive_allow_assertion",
+    "tls_enforced",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "TCP",
+  "provider": "hybrid-vpn-bgp",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.0,
+  "simulated_reachable": true,
+  "simulated_rtt_ms": 46.0,
+  "source_endpoint": "172.24.20.8:443",
+  "status": "PASS",
+  "target_endpoint": "10.40.1.10:443",
+  "target_port": 443,
+  "test_id": "net-hyb-stg-er-011",
+  "tls_required": true
+}

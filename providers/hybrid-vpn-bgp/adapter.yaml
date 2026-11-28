@@ -1,0 +1,4 @@
+provider_id: hybrid-vpn-bgp
+probe_engine: IPSEC_BGP_BFD_SESSION_AND_SYNTHETIC_PROBE
+default_mtu_bytes: 1400
+supports_transit_gateway_trace: true

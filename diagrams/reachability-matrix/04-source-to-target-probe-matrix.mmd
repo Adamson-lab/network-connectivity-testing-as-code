@@ -1,0 +1,21 @@
+flowchart LR
+    subgraph Sources["Source Endpoints"]
+        EKS["AWS EKS (10.10.1.24)"]
+        DMZ["AWS DMZ (10.10.9.50)"]
+        AKS["Azure AKS (10.20.1.15)"]
+        GKE["GCP GKE (10.30.2.19)"]
+        DC1["Lagos DC1 (172.24.10.2)"]
+    end
+
+    subgraph Targets["Target Endpoints & Protocols"]
+        RDS["RDS Aurora TCP:5432"]
+        KV["Azure KeyVault HTTPS:443"]
+        DNS["GCP Cloud DNS DNS:53"]
+        BGP["AWS Direct Connect BGP:179"]
+    end
+
+    EKS -->|Allow + SLA| RDS
+    DMZ -.->|Expected Deny| RDS
+    AKS -->|TLS + SLA| KV
+    GKE -->|Low RTT| DNS
+    DC1 -->|BGP Peering| BGP

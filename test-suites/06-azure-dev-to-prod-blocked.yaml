@@ -1,0 +1,16 @@
+test_id: net-az-dev-prod-006
+provider: azure-connectivity
+environment: dev
+source_endpoint: 10.22.5.14:443
+target_endpoint: 10.20.8.9:443
+protocol: HTTPS
+target_port: 443
+expected_reachable: false
+max_rtt_ms: 30.0
+max_loss_pct: 100.0
+mtu_bytes: 1500
+tls_required: true
+simulated_rtt_ms: 0.0
+simulated_loss_pct: 100.0
+simulated_reachable: false
+owner_team: zero-trust-net

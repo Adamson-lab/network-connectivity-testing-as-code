@@ -1,0 +1,29 @@
+{
+  "environment": "dev",
+  "expected_reachable": false,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 100.0,
+  "max_rtt_ms": 30.0,
+  "mtu_bytes": 1500,
+  "owner_team": "zero-trust-net",
+  "posture_tags": [
+    "nonprod_path",
+    "negative_deny_assertion",
+    "tls_enforced",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "HTTPS",
+  "provider": "azure-connectivity",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 100.0,
+  "simulated_reachable": false,
+  "simulated_rtt_ms": 0.0,
+  "source_endpoint": "10.22.5.14:443",
+  "status": "PASS",
+  "target_endpoint": "10.20.8.9:443",
+  "target_port": 443,
+  "test_id": "net-az-dev-prod-006",
+  "tls_required": true
+}

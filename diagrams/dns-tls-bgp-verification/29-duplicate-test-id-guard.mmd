@@ -1,0 +1,4 @@
+flowchart LR
+    ID["test_id"] --> Seen{"Already in seen_ids?"}
+    Seen -->|Yes| Err["Reject Duplicate test_id"]
+    Seen -->|No| Keep["Accept Test Spec"]

@@ -1,0 +1,30 @@
+{
+  "environment": "shared-services",
+  "expected_reachable": true,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.05,
+  "max_rtt_ms": 12.0,
+  "mtu_bytes": 9001,
+  "owner_team": "storage-infra",
+  "posture_tags": [
+    "nonprod_path",
+    "positive_allow_assertion",
+    "tls_enforced",
+    "jumbo_mtu_9000",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "HTTPS",
+  "provider": "aws-reachability",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.0,
+  "simulated_reachable": true,
+  "simulated_rtt_ms": 2.1,
+  "source_endpoint": "10.10.2.33:443",
+  "status": "PASS",
+  "target_endpoint": "10.10.250.10:443",
+  "target_port": 443,
+  "test_id": "net-aws-tgw-s3-003",
+  "tls_required": true
+}

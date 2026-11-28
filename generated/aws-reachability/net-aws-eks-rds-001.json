@@ -1,0 +1,30 @@
+{
+  "environment": "prod",
+  "expected_reachable": true,
+  "failure_reasons": [],
+  "loss_within_sla": true,
+  "max_loss_pct": 0.1,
+  "max_rtt_ms": 15.0,
+  "mtu_bytes": 9001,
+  "owner_team": "data-platform",
+  "posture_tags": [
+    "prod_path",
+    "positive_allow_assertion",
+    "tls_enforced",
+    "jumbo_mtu_9000",
+    "sla_latency_loss_compliant"
+  ],
+  "protocol": "TCP",
+  "provider": "aws-reachability",
+  "reachability_matched": true,
+  "rtt_within_sla": true,
+  "simulated_loss_pct": 0.0,
+  "simulated_reachable": true,
+  "simulated_rtt_ms": 3.4,
+  "source_endpoint": "10.10.1.24:443",
+  "status": "PASS",
+  "target_endpoint": "10.10.4.12:5432",
+  "target_port": 5432,
+  "test_id": "net-aws-eks-rds-001",
+  "tls_required": true
+}
